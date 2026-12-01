@@ -10,7 +10,7 @@ An AI-powered knowledge management system integrating LLM agents, persistent con
 **[Your Daily Tea](https://yourdailytea.com)**  
 An automated news platform built with scheduled workflows, and Supabase.
 
-**[Explore MiniLab]((https://github.com/kyraofx/mini-lab))**
+**[Explore MiniLab](https://github.com/kyraofx/mini-lab)**
 
 A collection of small, hands-on technical projects documenting my continuous learning across software development, AI engineering, and automation.
 
