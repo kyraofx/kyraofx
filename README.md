@@ -14,11 +14,7 @@ An automated news platform built with scheduled workflows and Supabase.
 
 **[Explore The Workshop](https://github.com/kyraofx/workshop)**
 
-A collection of mini projects exploring software development, AI engineering, and automation through hands-on implementation.
-
-Each project is a small, focused build designed to explore a technology, develop practical skills, and learn through experimentation.
-
-*Small builds. Big curiosity.*
+A collection of mini projects exploring software development, AI engineering, and automation through hands-on implementation. Each project is a small, focused build designed to explore a technology, develop practical skills, and learn through experimentation.
 
 ## Currently Exploring
 
