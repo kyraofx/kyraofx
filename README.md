@@ -8,11 +8,17 @@ I build AI applications, intelligent agents, and automation tools, with a focus 
 An AI-powered knowledge management system integrating LLM agents, persistent context, and Obsidian.
 
 **[Your Daily Tea](https://yourdailytea.com)**  
-An automated news platform built with scheduled workflows, and Supabase.
+An automated news platform built with scheduled workflows and Supabase.
 
-**[Explore The Lab](https://github.com/kyraofx/lab)**
+## The Workshop
 
-A collection of small, hands-on technical projects documenting my continuous learning across software development, AI engineering, and automation.
+**[Explore The Workshop](https://github.com/kyraofx/workshop)**
+
+A collection of mini projects exploring software development, AI engineering, and automation through hands-on implementation.
+
+Each project is a small, focused build designed to explore a technology, develop practical skills, and learn through experimentation.
+
+*Small builds. Big curiosity.*
 
 ## Currently Exploring
 
@@ -23,11 +29,9 @@ A collection of small, hands-on technical projects documenting my continuous lea
 - AI Agents & Orchestration
 - RAG & Knowledge Retrieval
 
-I explore these areas through hands-on implementation and technical experiments documented in [The Lab](https://github.com/kyraofx/lab).
-
 ## Background
 
 **M.S. Applied Statistics**  
-**B.S. Pure Mathematics**  
+**B.S. Pure Mathematics**
 
 California State University, Long Beach
