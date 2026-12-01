@@ -23,7 +23,7 @@ A collection of small, hands-on technical projects documenting my continuous lea
 - AI Agents & Orchestration
 - RAG & Knowledge Retrieval
 
-I explore these areas through hands-on implementation and technical experiments documented in [MiniLab](https://github.com/kyraofx/lab).
+I explore these areas through hands-on implementation and technical experiments documented in [The Lab](https://github.com/kyraofx/lab).
 
 ## Background
 
