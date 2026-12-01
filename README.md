@@ -1,22 +1,35 @@
 # Hi, I'm Kyra.
 
-I build AI-assisted applications, intelligent agents, and automation tools, with a focus on practical solutions and thoughtful engineering.
+I build AI applications, intelligent agents, and automation tools, with a focus on practical solutions and thoughtful engineering.
 
-### Selected Projects
+## Selected Projects
 
-**Second Brain**  
+**[Second Brain](https://github.com/kyraofx/second-brain-llm-wiki)**  
 An AI-powered knowledge management system integrating LLM agents, persistent context, and Obsidian.
 
 **[Your Daily Tea](https://yourdailytea.com)**  
-An automated news platform built with AI agents, scheduled workflows, and Supabase.
+An automated news platform built with scheduled workflows, and Supabase.
 
-### Currently Exploring
+## MiniLab
 
-- Agent orchestration and multi-agent architectures
-- Context engineering, memory, and tool integration
-- Reliable LLM applications and workflow automation
-- Building and deploying end-to-end AI products
+**[Explore MiniLab](https://github.com/kyraofx/minilab)**
 
-### Background
-M.S. Applied Statistics · B.S. Pure Mathematics
+A collection of small, hands-on technical projects documenting my continuous learning across software development, AI engineering, and automation.
+
+## Currently Exploring
+
+- APIs & Integrations
+- LLM Engineering
+- Workflow Automation
+- MCP & Tool Integration
+- AI Agents & Orchestration
+- RAG & Knowledge Retrieval
+
+I explore these areas through hands-on implementation and technical experiments documented in [MiniLab](https://github.com/kyraofx/minilab).
+
+## Background
+
+**M.S. Applied Statistics**  
+**B.S. Pure Mathematics**  
+
 California State University, Long Beach
