@@ -10,9 +10,6 @@ An AI-powered knowledge management system integrating LLM agents, persistent con
 **[Your Daily Tea](https://yourdailytea.com)**  
 An automated news platform built with AI agents, scheduled workflows, and Supabase.
 
-**Time-Keeper**  
-A personal time-tracking application for activity logging and productivity insights.
-
 ### Currently Exploring
 
 - Agent orchestration and multi-agent architectures
