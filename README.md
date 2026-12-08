@@ -26,5 +26,3 @@ A collection of mini projects exploring software development, AI engineering, an
 
 **M.S. Applied Statistics**  
 **B.S. Pure Mathematics**
-
-California State University, Long Beach
