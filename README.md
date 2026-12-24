@@ -7,11 +7,11 @@ I build AI applications, intelligent agents, and automation tools, with a focus 
 **[Second Brain](https://github.com/kyraofx/second-brain-llm-wiki)**  
 An AI-powered knowledge management system integrating LLM agents, persistent context, and Obsidian.
 
-**[Your Daily Tea](https://yourdailytea.com)**  
-An automated news platform built with scheduled workflows and Supabase.
-
 **[Explore The Workshop](https://github.com/kyraofx/workshop)**
 A collection of mini projects exploring software development, AI engineering, and automation through hands-on implementation. Each project is a small, focused build designed to explore a technology, develop practical skills, and learn through experimentation.
+
+**[Your Daily Tea](https://yourdailytea.com)**  
+An automated news platform built with scheduled workflows and Supabase.
 
 ## Currently Exploring
 
