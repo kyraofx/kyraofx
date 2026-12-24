@@ -15,10 +15,6 @@ A collection of mini projects exploring software development, AI engineering, an
 
 ## Currently Exploring
 
-- APIs & Integrations
-- LLM Engineering
-- Workflow Automation
-- MCP & Tool Integration
 - AI Agents & Orchestration
 - RAG & Knowledge Retrieval
 
